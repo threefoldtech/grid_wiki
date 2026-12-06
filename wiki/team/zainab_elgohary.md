@@ -1,8 +1,6 @@
 # Zainab Elgohary
 
 
-<img src="img/zainab.png" alt="img" width=200px />
-
 - specialities/skills
   - Javascript/Typescript
   - Vue/Svelte
